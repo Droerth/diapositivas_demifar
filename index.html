@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>demifar</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEMIFAR // SYSTEM PRESENTATION</title>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.33/dist/lenis.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;800&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- OVERLAYS -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+    <div class="noise"></div>
+
+    <!-- HUD -->
+    <div class="hud">
+        <div class="hud-top">
+            <span>SYS.DEMIFAR.READY</span>
+            <div class="hud-line"></div>
+            <span>FPS: <strong id="fps">60</strong></span>
+        </div>
+        <div class="center-nav" style="align-self: flex-start; margin-top: auto; margin-bottom: auto; writing-mode: vertical-rl; transform: rotate(180deg);">
+            SCROLL VELOCITY // <strong id="vel-readout">0.00</strong>
+        </div>
+        <div class="hud-bottom">
+            <span>COORD: <strong id="coord">000.000</strong></span>
+            <div class="hud-line"></div>
+            <span>VER 1.0.0 [STABLE]</span>
+        </div>
+    </div>
+
+    <!-- NAVEGADOR FANTASMA (info arriba + progreso abajo) -->
+    <div class="nav-overlay" id="navOverlay">
+        <!-- Info del capítulo actual (arriba) -->
+        <div class="nav-chapter" id="navChapter">
+            <span class="nav-label">CHAPTER</span>
+            <span class="nav-counter">
+                <strong id="navCounter">01</strong> / <span id="navTotal">08</span>
+            </span>
+            <span class="nav-title" id="navTitle">DEMIFAR</span>
+        </div>
+
+        <!-- Hint sutil (centro, casi invisible) -->
+        <div class="nav-hint" id="navHint">
+            <span class="nav-hint-dot">●</span>
+            <span class="nav-hint-text">CLICK ANYWHERE</span>
+        </div>
+
+        <!-- Barra de progreso (abajo) -->
+        <div class="nav-progress">
+            <div class="nav-progress-bar" id="navProgressBar"></div>
+            <div class="nav-progress-dots" id="navProgressDots"></div>
+        </div>
+    </div>
+
+    <!-- 3D WORLD -->
+    <div class="viewport" id="viewport">
+        <div class="world" id="world"></div>
+    </div>
+
+    <div class="scroll-proxy"></div>
+
+</body>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
